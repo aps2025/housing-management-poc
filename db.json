@@ -1,0 +1,119 @@
+{
+  "societies": [
+    {
+      "id": 1,
+      "name": "Green Valley Residency",
+      "address": "123 Main Street",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400001",
+      "totalApartments": 120,
+      "totalBuildings": 4
+    },
+    {
+      "id": 2,
+      "name": "Sunrise Towers",
+      "address": "456 Park Avenue",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "pincode": "560001",
+      "totalApartments": 200,
+      "totalBuildings": 6
+    }
+  ],
+  "buildings": [
+    {
+      "id": 1,
+      "societyId": 1,
+      "name": "Tower A",
+      "floors": 15,
+      "unitsPerFloor": 4
+    },
+    {
+      "id": 2,
+      "societyId": 1,
+      "name": "Tower B",
+      "floors": 15,
+      "unitsPerFloor": 4
+    }
+  ],
+  "apartments": [
+    {
+      "id": 1,
+      "buildingId": 1,
+      "unit": "101",
+      "floor": 1,
+      "status": "occupied",
+      "owner": "John Doe",
+      "area": "1200 sqft"
+    },
+    {
+      "id": 2,
+      "buildingId": 1,
+      "unit": "102",
+      "floor": 1,
+      "status": "vacant",
+      "owner": "",
+      "area": "1200 sqft"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@housing.com",
+      "phone": "9876543210",
+      "role": "super_admin",
+      "societyId": null
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "Super Admin",
+      "permissions": {
+        "view_all": true,
+        "create_society": true,
+        "manage_roles": true,
+        "manage_users": true,
+        "manage_permissions": true
+      }
+    },
+    {
+      "id": 2,
+      "name": "Society Admin",
+      "permissions": {
+        "view_properties": true,
+        "manage_users": true,
+        "manage_maintenance": true
+      }
+    }
+  ],
+  "permissions": [
+    {
+      "id": 1,
+      "name": "view_properties",
+      "description": "View all properties"
+    },
+    {
+      "id": 2,
+      "name": "manage_users",
+      "description": "Manage user accounts"
+    },
+    {
+      "id": 3,
+      "name": "manage_payments",
+      "description": "Manage payment records"
+    },
+    {
+      "id": 4,
+      "name": "view_reports",
+      "description": "View reports"
+    },
+    {
+      "id": 5,
+      "name": "manage_maintenance",
+      "description": "Manage maintenance requests"
+    }
+  ]
+}
